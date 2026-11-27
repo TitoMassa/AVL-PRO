@@ -1,0 +1,57 @@
+{
+  "name": "EFISAT AVL-PRO · U+ Touch, U+ Pro, Smart Move Pro & Cuándo Llega",
+  "short_name": "AVL-PRO",
+  "description": "Ecosistema PWA integral de gestión de flotas y transporte público basado en EFISAT U+ Pro, U+ Touch, Smart Move Pro y ¿Cuándo Llega? / ¿Cuándo Pasa? con navegación GPS real, diagramas, horarios y telemetría.",
+  "lang": "es-AR",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B131B",
+  "theme_color": "#0B131B",
+  "categories": ["navigation", "utilities", "productivity", "travel"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Consola U+ Touch",
+      "short_name": "U+ Touch",
+      "description": "Abrir consola embarcada táctil de conductor con GPS y adelanto/atraso",
+      "url": "./?module=u-touch",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Consola U+ Pro",
+      "short_name": "U+ Pro",
+      "description": "Abrir terminal embarcada U+ Pro con teclas físicas y display HD",
+      "url": "./?module=u-pro",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Smart Move Pro",
+      "short_name": "Smart Move",
+      "description": "Centro de despacho, mapa satelital, líneas, horarios y diagramas",
+      "url": "./?module=smartmove",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "¿Cuándo Llega? / ¿Cuándo Pasa?",
+      "short_name": "Cuándo Llega",
+      "description": "Consultar arribos en tiempo real y paradas cercanas",
+      "url": "./?module=cuandollega",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
